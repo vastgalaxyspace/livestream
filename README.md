@@ -20,6 +20,6 @@ After setup is complete, use `Main_run.bat` every time.
 - `requirements.txt`
 - `main.py`
 - `app\config\users.json`
-- `app\credentials\service_account.json`
+- `.env`
 
 Do not copy an old `venv` folder from another PC. The launcher creates it again.

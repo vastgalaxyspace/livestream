@@ -101,9 +101,15 @@ if not exist "app\config\users.json" (
 echo Configuration files found
 
 :: Check if credentials exist
-if not exist "app\credentials\service_account.json" (
-    echo WARNING: app\credentials\service_account.json not found
+if not exist ".env" (
+    echo WARNING: .env not found
     echo OCR functionality may not work without Google Cloud credentials
+) else (
+    findstr /C:"GOOGLE_SERVICE_ACCOUNT_JSON=" ".env" >nul
+    if errorlevel 1 (
+        echo WARNING: GOOGLE_SERVICE_ACCOUNT_JSON not found in .env
+        echo OCR functionality may not work without Google Cloud credentials
+    )
 )
 
 echo.

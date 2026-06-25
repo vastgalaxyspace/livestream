@@ -1,9 +1,12 @@
 # ocr/vision_ocr.py
 
+import json
 import os
 import re
 import logging
 from google.cloud import vision
+from google.oauth2 import service_account
+from dotenv import load_dotenv
 
 try:
     from ..utils.image_utils import prepare_image_for_ocr
@@ -13,23 +16,37 @@ except ImportError:
 logger = logging.getLogger(__name__)
 _vision_client = None
 _credentials_initialized = False
+_credentials = None
+
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ENV_PATH = os.path.join(PROJECT_ROOT, ".env")
 
 def setup_vision_client():
-    global _vision_client, _credentials_initialized
+    global _vision_client, _credentials_initialized, _credentials
 
     if not _credentials_initialized:
-        credentials_path = os.path.join(
-            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-            "credentials",
-            "service_account.json",
-        )
-        if not os.path.exists(credentials_path):
-            raise FileNotFoundError(f"Google Vision credentials not found at: {credentials_path}")
-        os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = credentials_path
+        load_dotenv(ENV_PATH)
+
+        service_account_json = os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON")
+        if service_account_json:
+            try:
+                service_account_info = json.loads(service_account_json)
+            except json.JSONDecodeError as exc:
+                raise ValueError("Invalid GOOGLE_SERVICE_ACCOUNT_JSON in .env") from exc
+            _credentials = service_account.Credentials.from_service_account_info(service_account_info)
+        elif os.getenv("GOOGLE_APPLICATION_CREDENTIALS"):
+            credentials_path = os.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+            if not os.path.exists(credentials_path):
+                raise FileNotFoundError(f"Google Vision credentials not found at: {credentials_path}")
+        else:
+            raise RuntimeError(
+                "Google Vision credentials not configured. Set GOOGLE_SERVICE_ACCOUNT_JSON in .env."
+            )
+
         _credentials_initialized = True
 
     if _vision_client is None:
-        _vision_client = vision.ImageAnnotatorClient()
+        _vision_client = vision.ImageAnnotatorClient(credentials=_credentials)
         logger.info("[OCR] Initialized Google Vision client")
 
     return _vision_client
