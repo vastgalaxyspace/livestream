@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "AK",
+      "name": "KHODAL",
+      "username": "bazaarmain1@gmail.com",
+      "password": "Khodalmaa1111111",
+      "request_key": "machine5",
+      "enabled": true,
+      "capture_interval": 1,
+      "max_captures": 2000
+    }
+   
+  ],
+  "dashboard": {
+    "capture_method": "screenshot",
+    "login_url": "https://account.clevguard.org/login",
+    "live_view_url": "https://panel.clevguard.org/monivisor-live-screen",
+    "selectors": {
+      "username": "input[type=\"text\"][placeholder=\"Email Address\"]",
+      "password": "input[type=\"password\"]",
+      "login_button": "button.btn-login",
+      "canvas": ".pc-new-video-box",
+      "play_button": ".play-btn"
+    }
+  },
+  "api": {
+    "endpoint": "https://be.khodalmaa.in/api/v1/project1_data",
+    "timeout": 10
+  },
+  "ocr": {
+    "engine": "google_vision",
+    "save_images": true,
+    "images_dir": "images"
+  }
+} 

@@ -1,0 +1,487 @@
+2026-06-16 21:56:36,802 - INFO - Runtime log file: C:\Users\ratan\OneDrive\Desktop\CLEVGUARD 220\LiveStreamData\logs\run_20260616_215636.log
+2026-06-16 21:56:38,862 - INFO - ✅ Loaded configuration for 1 users
+2026-06-16 21:56:39,426 - INFO - 🎯 Starting sessions for 1 enabled users
+2026-06-16 21:56:39,426 - INFO - 🚀 Starting session for KHODAL (User 1) with profile: user_data\user_0
+2026-06-16 21:56:41,553 - INFO - Logging in user: KHODAL (bazaarmain1@gmail.com)
+2026-06-16 21:56:44,094 - INFO - KHODAL already appears to be logged in: https://account.clevguard.org/home
+2026-06-16 21:56:48,146 - INFO - 📸 Using screenshot capture for KHODAL
+2026-06-16 21:56:48,146 - INFO - 📸 Starting capture process for KHODAL
+2026-06-16 21:56:48,146 - INFO - 🌐 Navigating to live view page (this may take time to load)...
+2026-06-16 21:56:48,380 - INFO - ⏳ Waiting for page to fully load...
+2026-06-16 21:56:48,380 - INFO - ⏳ Waiting for play button to appear: .play-btn
+2026-06-16 21:56:48,380 - INFO -    (Play button indicates the page has fully loaded)
+2026-06-16 21:56:50,522 - INFO - ⏳ Play button not found yet... (attempt 1/12)
+2026-06-16 21:56:50,522 - INFO -    Waiting 20 seconds before next check...
+2026-06-16 21:57:12,625 - INFO - ✅ Play button found and visible! (attempt 2/12)
+2026-06-16 21:57:12,626 - INFO - 🔘 Clicking play button...
+2026-06-16 21:57:14,765 - INFO - ✅ Play button clicked, video should be starting
+2026-06-16 21:57:14,765 - INFO - 🔍 Waiting for canvas element: .pc-new-video-box
+2026-06-16 21:57:19,772 - INFO - ✅ Canvas element (.pc-new-video-box) found and visible (attempt 1)
+2026-06-16 21:57:20,820 - INFO - 🔄 Starting capture loop for KHODAL (max: 2000, interval: 1s)
+2026-06-16 21:57:25,959 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:57:28,652 - INFO - [OCR] Initialized Google Vision client
+2026-06-16 21:57:30,012 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:57:30,879 - INFO - [OCR] Image size: 4259346 bytes
+2026-06-16 21:57:37,892 - INFO - [OCR DEBUG] OCR Results: 2528 chars, 1 page(s), 232 block(s)
+2026-06-16 21:57:37,896 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:57:37,946 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_215727_338863.png: 209/220 expected keys (95.0%). Skipping column OCR for speed.
+2026-06-16 21:57:37,948 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215727_338863.png: 9.53s
+2026-06-16 21:57:37,948 - INFO - Using request_key: machine5
+2026-06-16 21:57:39,517 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:57:39,517 - INFO - Website post duration for machine5: 1.56s status=200
+2026-06-16 21:57:39,522 - INFO - 💾 Updated previous call data
+2026-06-16 21:57:39,522 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215727_338863.png: 18.70s
+2026-06-16 21:57:39,522 - INFO - 📊 KHODAL: Capture #1, OCR completed
+2026-06-16 21:57:45,822 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:57:49,582 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:57:50,516 - INFO - [OCR] Image size: 4222893 bytes
+2026-06-16 21:57:57,283 - INFO - [OCR DEBUG] OCR Results: 2522 chars, 1 page(s), 235 block(s)
+2026-06-16 21:57:57,283 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:57:57,333 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_215747_192518.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 21:57:57,335 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215747_192518.png: 9.11s
+2026-06-16 21:57:57,335 - INFO - Using request_key: machine5
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 3, position 15: 337 -> 0 -> 337 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:57:57,335 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 10, position 20: 677 -> 0 -> 677 -> 0
+2026-06-16 21:57:57,340 - INFO - 🔄 Replaced zero value in column 10, position 21: 000 -> 0 -> 000 -> 0
+2026-06-16 21:57:58,218 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:57:58,222 - INFO - Website post duration for machine5: 0.88s status=200
+2026-06-16 21:57:58,224 - INFO - 💾 Updated previous call data
+2026-06-16 21:57:58,224 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215747_192518.png: 17.70s
+2026-06-16 21:57:58,224 - INFO - 📊 KHODAL: Capture #2, OCR completed
+2026-06-16 21:58:04,438 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:58:08,579 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:58:09,622 - INFO - [OCR] Image size: 4239105 bytes
+2026-06-16 21:58:16,252 - INFO - [OCR DEBUG] OCR Results: 2539 chars, 1 page(s), 228 block(s)
+2026-06-16 21:58:16,252 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:58:16,296 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_215805_844326.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 21:58:16,303 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215805_844326.png: 9.28s
+2026-06-16 21:58:16,303 - INFO - Using request_key: machine5
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 3, position 15: 337 -> 0 -> 337 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:58:16,305 - INFO - 🔄 Replaced zero value in column 10, position 21: 000 -> 0 -> 000 -> 0
+2026-06-16 21:58:17,166 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:58:17,166 - INFO - Website post duration for machine5: 0.86s status=200
+2026-06-16 21:58:17,171 - INFO - 💾 Updated previous call data
+2026-06-16 21:58:17,171 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215805_844326.png: 17.95s
+2026-06-16 21:58:17,171 - INFO - 📊 KHODAL: Capture #3, OCR completed
+2026-06-16 21:58:23,449 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:58:27,642 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:58:28,636 - INFO - [OCR] Image size: 4232748 bytes
+2026-06-16 21:58:35,635 - INFO - [OCR DEBUG] OCR Results: 2535 chars, 1 page(s), 239 block(s)
+2026-06-16 21:58:35,635 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:58:35,684 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_215824_932755.png: 209/220 expected keys (95.0%). Skipping column OCR for speed.
+2026-06-16 21:58:35,684 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215824_932755.png: 9.60s
+2026-06-16 21:58:35,684 - INFO - Using request_key: machine5
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 3, position 15: 337 -> 0 -> 337 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:58:35,684 - INFO - 🔄 Replaced zero value in column 10, position 21: 000 -> 0 -> 000 -> 0
+2026-06-16 21:58:36,582 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:58:36,590 - INFO - Website post duration for machine5: 0.89s status=200
+2026-06-16 21:58:36,592 - INFO - 💾 Updated previous call data
+2026-06-16 21:58:36,592 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215824_932755.png: 18.41s
+2026-06-16 21:58:36,593 - INFO - 📊 KHODAL: Capture #4, OCR completed
+2026-06-16 21:58:42,814 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:58:46,945 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:58:47,929 - INFO - [OCR] Image size: 4231658 bytes
+2026-06-16 21:58:54,595 - INFO - [OCR DEBUG] OCR Results: 2535 chars, 1 page(s), 237 block(s)
+2026-06-16 21:58:54,595 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:58:54,636 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_215844_272553.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 21:58:54,636 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215844_272553.png: 9.24s
+2026-06-16 21:58:54,636 - INFO - Using request_key: machine5
+2026-06-16 21:58:54,636 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 3, position 15: 337 -> 0 -> 337 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:58:54,638 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:58:54,640 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:58:54,640 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:58:54,640 - INFO - 🔄 Replaced zero value in column 10, position 21: 000 -> 0 -> 000 -> 0
+2026-06-16 21:58:55,484 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:58:55,490 - INFO - Website post duration for machine5: 0.86s status=200
+2026-06-16 21:58:55,493 - INFO - 💾 Updated previous call data
+2026-06-16 21:58:55,493 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215844_272553.png: 17.90s
+2026-06-16 21:58:55,493 - INFO - 📊 KHODAL: Capture #5, OCR completed
+2026-06-16 21:59:01,945 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:59:05,904 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:59:06,842 - INFO - [OCR] Image size: 4213499 bytes
+2026-06-16 21:59:13,528 - INFO - [OCR DEBUG] OCR Results: 2542 chars, 1 page(s), 239 block(s)
+2026-06-16 21:59:13,528 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:59:15,372 - INFO - [OCR] Upscaled image for OCR: 359x1474 -> 1436x5896
+2026-06-16 21:59:16,269 - INFO - [OCR] Image size: 3249765 bytes
+2026-06-16 21:59:21,558 - INFO - [OCR DEBUG] OCR Results: 224 chars, 1 page(s), 45 block(s)
+2026-06-16 21:59:21,558 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 1436x5896
+2026-06-16 21:59:21,562 - INFO - [OCR] Combined full-image and column OCR for images\AK\canvas_capture_AK_20260616_215903_328909.png: 227 pairs, column accepts={}
+2026-06-16 21:59:21,572 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215903_328909.png: 17.17s
+2026-06-16 21:59:21,572 - INFO - Using request_key: machine5
+2026-06-16 21:59:21,578 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:59:21,579 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:59:21,581 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:59:21,581 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:59:21,581 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:59:21,582 - INFO - 🔄 Replaced zero value in column 10, position 21: 000 -> 0 -> 000 -> 0
+2026-06-16 21:59:22,400 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:59:22,404 - INFO - Website post duration for machine5: 0.83s status=200
+2026-06-16 21:59:22,404 - INFO - 💾 Updated previous call data
+2026-06-16 21:59:22,406 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215903_328909.png: 25.90s
+2026-06-16 21:59:22,406 - INFO - 📊 KHODAL: Capture #6, OCR completed
+2026-06-16 21:59:28,478 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 21:59:32,712 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 21:59:33,675 - INFO - [OCR] Image size: 4234271 bytes
+2026-06-16 21:59:41,282 - INFO - [OCR DEBUG] OCR Results: 2567 chars, 1 page(s), 218 block(s)
+2026-06-16 21:59:41,282 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 21:59:43,403 - INFO - [OCR] Upscaled image for OCR: 359x1474 -> 1436x5896
+2026-06-16 21:59:44,353 - INFO - [OCR] Image size: 3258597 bytes
+2026-06-16 21:59:49,216 - INFO - [OCR DEBUG] OCR Results: 231 chars, 1 page(s), 45 block(s)
+2026-06-16 21:59:49,218 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 1436x5896
+2026-06-16 21:59:51,044 - INFO - [OCR] Upscaled image for OCR: 359x1474 -> 1436x5896
+2026-06-16 21:59:51,862 - INFO - [OCR] Image size: 2256078 bytes
+2026-06-16 21:59:55,380 - INFO - [OCR DEBUG] OCR Results: 155 chars, 1 page(s), 21 block(s)
+2026-06-16 21:59:55,382 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 1436x5896
+2026-06-16 21:59:55,392 - INFO - [OCR] Combined full-image and column OCR for images\AK\canvas_capture_AK_20260616_215929_971083.png: 227 pairs, column accepts={10: 1}
+2026-06-16 21:59:55,397 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_215929_971083.png: 24.25s
+2026-06-16 21:59:55,397 - INFO - Using request_key: machine5
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 21:59:55,399 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 21:59:55,402 - INFO - 🔄 Replaced zero value in column 6, position 19: 880 -> 0 -> 880 -> 0
+2026-06-16 21:59:55,402 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 21:59:55,402 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 21:59:55,404 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 21:59:55,404 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 21:59:55,404 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 21:59:55,404 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 21:59:55,404 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 21:59:56,294 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 21:59:56,296 - INFO - Website post duration for machine5: 0.89s status=200
+2026-06-16 21:59:56,299 - INFO - 💾 Updated previous call data
+2026-06-16 21:59:56,300 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_215929_971083.png: 32.89s
+2026-06-16 21:59:56,300 - INFO - 📊 KHODAL: Capture #7, OCR completed
+2026-06-16 22:00:02,842 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:00:06,764 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:00:07,687 - INFO - [OCR] Image size: 3847203 bytes
+2026-06-16 22:00:13,867 - INFO - [OCR DEBUG] OCR Results: 2538 chars, 1 page(s), 225 block(s)
+2026-06-16 22:00:13,867 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:00:13,915 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220004_288866.png: 211/220 expected keys (95.9%). Skipping column OCR for speed.
+2026-06-16 22:00:13,915 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220004_288866.png: 8.63s
+2026-06-16 22:00:13,915 - INFO - Using request_key: machine5
+2026-06-16 22:00:13,915 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 22:00:13,915 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 22:00:13,915 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:00:13,915 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:00:13,920 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:00:13,920 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:00:13,920 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:00:13,920 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:00:13,920 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:00:13,921 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:00:13,921 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:00:13,921 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:00:13,921 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:00:13,921 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:00:14,774 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:00:14,774 - INFO - Website post duration for machine5: 0.86s status=200
+2026-06-16 22:00:14,774 - INFO - 💾 Updated previous call data
+2026-06-16 22:00:14,780 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220004_288866.png: 17.48s
+2026-06-16 22:00:14,780 - INFO - 📊 KHODAL: Capture #8, OCR completed
+2026-06-16 22:00:21,912 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:00:26,192 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:00:27,126 - INFO - [OCR] Image size: 3869965 bytes
+2026-06-16 22:00:33,324 - INFO - [OCR DEBUG] OCR Results: 2543 chars, 1 page(s), 213 block(s)
+2026-06-16 22:00:33,325 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:00:33,372 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220023_543444.png: 211/220 expected keys (95.9%). Skipping column OCR for speed.
+2026-06-16 22:00:33,372 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220023_543444.png: 8.73s
+2026-06-16 22:00:33,372 - INFO - Using request_key: machine5
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:00:33,375 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:00:33,377 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:00:33,377 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:00:33,377 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:00:33,379 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:00:33,379 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:00:33,379 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:00:33,379 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:00:33,379 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:00:34,282 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:00:34,288 - INFO - Website post duration for machine5: 0.91s status=200
+2026-06-16 22:00:34,288 - INFO - 💾 Updated previous call data
+2026-06-16 22:00:34,288 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220023_543444.png: 18.51s
+2026-06-16 22:00:34,288 - INFO - 📊 KHODAL: Capture #9, OCR completed
+2026-06-16 22:00:37,322 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:00:41,205 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:00:42,077 - INFO - [OCR] Image size: 3879830 bytes
+2026-06-16 22:00:48,472 - INFO - [OCR DEBUG] OCR Results: 2544 chars, 1 page(s), 219 block(s)
+2026-06-16 22:00:48,474 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:00:48,522 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220038_744570.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 22:00:48,523 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220038_744570.png: 8.78s
+2026-06-16 22:00:48,523 - INFO - Using request_key: machine5
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:00:48,523 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:00:48,527 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:00:49,454 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:00:49,454 - INFO - Website post duration for machine5: 0.92s status=200
+2026-06-16 22:00:49,454 - INFO - 💾 Updated previous call data
+2026-06-16 22:00:49,462 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220038_744570.png: 14.17s
+2026-06-16 22:00:49,462 - INFO - 📊 KHODAL: Capture #10, OCR completed
+2026-06-16 22:00:56,304 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:01:00,189 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:01:01,092 - INFO - [OCR] Image size: 3882911 bytes
+2026-06-16 22:01:07,146 - INFO - [OCR DEBUG] OCR Results: 2542 chars, 1 page(s), 206 block(s)
+2026-06-16 22:01:07,146 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:01:07,193 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220057_732921.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 22:01:07,193 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220057_732921.png: 8.47s
+2026-06-16 22:01:07,193 - INFO - Using request_key: machine5
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 1, position 19: 588 -> 0 -> 588 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 1, position 21: 777 -> 0 -> 777 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:01:07,193 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:01:08,092 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:01:08,094 - INFO - Website post duration for machine5: 0.89s status=200
+2026-06-16 22:01:08,094 - INFO - 💾 Updated previous call data
+2026-06-16 22:01:08,094 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220057_732921.png: 17.63s
+2026-06-16 22:01:08,094 - INFO - 📊 KHODAL: Capture #11, OCR completed
+2026-06-16 22:01:14,503 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:01:18,299 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:01:19,187 - INFO - [OCR] Image size: 3893238 bytes
+2026-06-16 22:01:25,664 - INFO - [OCR DEBUG] OCR Results: 2535 chars, 1 page(s), 208 block(s)
+2026-06-16 22:01:25,666 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:01:25,712 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220115_862284.png: 211/220 expected keys (95.9%). Skipping column OCR for speed.
+2026-06-16 22:01:25,712 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220115_862284.png: 8.89s
+2026-06-16 22:01:25,712 - INFO - Using request_key: machine5
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:01:25,717 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:01:26,791 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:01:26,795 - INFO - Website post duration for machine5: 1.08s status=200
+2026-06-16 22:01:26,798 - INFO - 💾 Updated previous call data
+2026-06-16 22:01:26,798 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220115_862284.png: 17.70s
+2026-06-16 22:01:26,798 - INFO - 📊 KHODAL: Capture #12, OCR completed
+2026-06-16 22:01:33,122 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:01:37,212 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:01:38,128 - INFO - [OCR] Image size: 3912141 bytes
+2026-06-16 22:01:44,404 - INFO - [OCR DEBUG] OCR Results: 2534 chars, 1 page(s), 199 block(s)
+2026-06-16 22:01:44,404 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:01:44,445 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220134_646719.png: 211/220 expected keys (95.9%). Skipping column OCR for speed.
+2026-06-16 22:01:44,445 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220134_646719.png: 8.76s
+2026-06-16 22:01:44,445 - INFO - Using request_key: machine5
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:01:44,445 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:01:45,295 - INFO - HTTP Request: POST https://be.khodalmaa.in/api/v1/project1_data "HTTP/1.1 200 OK"
+2026-06-16 22:01:45,302 - INFO - Website post duration for machine5: 0.86s status=200
+2026-06-16 22:01:45,308 - INFO - 💾 Updated previous call data
+2026-06-16 22:01:45,308 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220134_646719.png: 17.50s
+2026-06-16 22:01:45,308 - INFO - 📊 KHODAL: Capture #13, OCR completed
+2026-06-16 22:01:51,122 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:01:54,992 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:01:55,912 - INFO - [OCR] Image size: 3912445 bytes
+2026-06-16 22:02:02,159 - INFO - [OCR DEBUG] OCR Results: 2537 chars, 1 page(s), 199 block(s)
+2026-06-16 22:02:02,159 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:02:02,209 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220152_473756.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 22:02:02,211 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220152_473756.png: 8.71s
+2026-06-16 22:02:02,211 - INFO - Using request_key: machine5
+2026-06-16 22:02:02,213 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:02:02,213 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:02:02,214 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:02:02,216 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:02:02,216 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:02:02,216 - INFO - No entry changes for machine5; upload skipped
+2026-06-16 22:02:02,218 - INFO - 💾 Updated previous call data
+2026-06-16 22:02:02,218 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220152_473756.png: 15.91s
+2026-06-16 22:02:02,218 - INFO - 📊 KHODAL: Capture #14, OCR completed
+2026-06-16 22:02:08,532 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:02:12,582 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:02:13,533 - INFO - [OCR] Image size: 3913142 bytes
+2026-06-16 22:02:20,232 - INFO - [OCR DEBUG] OCR Results: 2537 chars, 1 page(s), 195 block(s)
+2026-06-16 22:02:20,232 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:02:20,278 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220210_052577.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 22:02:20,279 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220210_052577.png: 9.23s
+2026-06-16 22:02:20,279 - INFO - Using request_key: machine5
+2026-06-16 22:02:20,279 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:02:20,279 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:02:20,279 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:02:20,279 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:02:20,282 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:02:20,282 - INFO - No entry changes for machine5; upload skipped
+2026-06-16 22:02:20,282 - INFO - 💾 Updated previous call data
+2026-06-16 22:02:20,282 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220210_052577.png: 17.06s
+2026-06-16 22:02:20,286 - INFO - 📊 KHODAL: Capture #15, OCR completed
+2026-06-16 22:02:27,107 - INFO - Captured element using html2canvas (3750x2097)
+2026-06-16 22:02:31,428 - INFO - [OCR] Processing image: 3750x2097 pixels
+2026-06-16 22:02:32,522 - INFO - [OCR] Image size: 4535670 bytes
+2026-06-16 22:02:39,893 - INFO - [OCR DEBUG] OCR Results: 2540 chars, 1 page(s), 208 block(s)
+2026-06-16 22:02:39,895 - INFO - [OCR DEBUG] Page 1 dimensions from OCR: 3750x2097
+2026-06-16 22:02:39,935 - INFO - [OCR] Full-image OCR accepted for images\AK\canvas_capture_AK_20260616_220228_635719.png: 210/220 expected keys (95.5%). Skipping column OCR for speed.
+2026-06-16 22:02:39,942 - INFO - ⏱️ OCR duration for canvas_capture_AK_20260616_220228_635719.png: 10.07s
+2026-06-16 22:02:39,942 - INFO - Using request_key: machine5
+2026-06-16 22:02:39,942 - WARNING - Holding suspicious entry jump for 0 until verified (1/2): 12000 -> 1
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 2, position 21: 444 -> 0 -> 444 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 3, position 20: 788 -> 0 -> 788 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 4, position 21: 888 -> 0 -> 888 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 5, position 21: 555 -> 0 -> 555 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 6, position 17: 556 -> 0 -> 556 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 6, position 21: 222 -> 0 -> 222 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 7, position 21: 999 -> 0 -> 999 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 8, position 16: 440 -> 0 -> 440 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 8, position 17: 477 -> 0 -> 477 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 10, position 13: 226 -> 0 -> 226 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 10, position 18: 550 -> 0 -> 550 -> 0
+2026-06-16 22:02:39,942 - INFO - 🔄 Replaced zero value in column 10, position 19: 668 -> 0 -> 668 -> 0
+2026-06-16 22:02:39,942 - INFO - No entry changes for machine5; upload skipped
+2026-06-16 22:02:39,949 - INFO - 💾 Updated previous call data
+2026-06-16 22:02:39,949 - INFO - KHODAL: end-to-end capture cycle for canvas_capture_AK_20260616_220228_635719.png: 18.66s
+2026-06-16 22:02:39,949 - INFO - 📊 KHODAL: Capture #16, OCR completed
+2026-06-16 22:02:40,988 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:42,022 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:43,352 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:44,380 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:45,414 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:46,452 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:47,462 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:48,493 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:49,522 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:50,552 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:51,593 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:52,912 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:53,933 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:54,976 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:56,006 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:57,048 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:58,062 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:02:59,095 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:00,128 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:01,152 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:02,183 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:03,222 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:04,273 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:05,315 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:06,345 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:07,378 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:08,407 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:09,437 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:10,468 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:11,497 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:12,536 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...
+2026-06-16 22:03:13,562 - WARNING - ⚠️ Canvas element not visible, waiting 1s before retry...

@@ -1,0 +1,6 @@
+﻿venv
+user_data
+.env
+INSTALL_ON_NEW_PC.txt
+__pycache__
+images

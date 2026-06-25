@@ -1,0 +1,17 @@
+2026-06-16 21:48:09,848 - INFO - Runtime log file: C:\Users\ratan\OneDrive\Desktop\CLEVGUARD 220\LiveStreamData\logs\run_20260616_214809.log
+2026-06-16 21:48:11,600 - INFO - ✅ Loaded configuration for 1 users
+2026-06-16 21:48:12,092 - INFO - 🎯 Starting sessions for 1 enabled users
+2026-06-16 21:48:12,092 - INFO - 🚀 Starting session for KHODAL (User 1) with profile: user_data\user_0
+2026-06-16 21:48:13,713 - INFO - Logging in user: KHODAL (bazaarmain1@gmail.com)
+2026-06-16 21:48:16,196 - INFO - Filled username using selector: input[type="text"][placeholder="Email Address"]
+2026-06-16 21:48:16,281 - INFO - Filled password using selector: input[type="password"]
+2026-06-16 21:48:16,298 - INFO - Clicking login button using selector: button.btn-login
+2026-06-16 21:48:21,396 - INFO - Login successful for KHODAL, URL: https://account.clevguard.org/home
+2026-06-16 21:48:25,413 - INFO - 📸 Using screenshot capture for KHODAL
+2026-06-16 21:48:25,413 - INFO - 📸 Starting capture process for KHODAL
+2026-06-16 21:48:25,413 - INFO - 🌐 Navigating to live view page (this may take time to load)...
+2026-06-16 21:48:25,618 - INFO - ⏳ Waiting for page to fully load...
+2026-06-16 21:48:25,619 - INFO - ⏳ Waiting for play button to appear: .play-btn
+2026-06-16 21:48:25,620 - INFO -    (Play button indicates the page has fully loaded)
+2026-06-16 21:48:27,793 - INFO - ⏳ Play button not found yet... (attempt 1/12)
+2026-06-16 21:48:27,793 - INFO -    Waiting 20 seconds before next check...

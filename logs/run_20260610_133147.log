@@ -1,0 +1,48 @@
+2026-06-10 13:31:47,755 - INFO - Runtime log file: C:\Users\ratan\OneDrive\Desktop\CLEVGUARD 220\LiveStreamData\logs\run_20260610_133147.log
+2026-06-10 13:31:52,514 - INFO - ✅ Loaded configuration for 1 users
+2026-06-10 13:32:01,883 - INFO - 🎯 Starting sessions for 1 enabled users
+2026-06-10 13:32:01,883 - INFO - 🚀 Starting session for KHODAL (User 1) with profile: user_data\user_0
+2026-06-10 13:32:06,613 - INFO - Logging in user: KHODAL (MAINBAZAAR788@gmail.com)
+2026-06-10 13:32:09,886 - INFO - KHODAL already appears to be logged in: https://account.clevguard.org/home
+2026-06-10 13:32:13,905 - INFO - 📸 Using screenshot capture for KHODAL
+2026-06-10 13:32:13,905 - INFO - 📸 Starting capture process for KHODAL
+2026-06-10 13:32:13,905 - INFO - 🌐 Navigating to live view page (this may take time to load)...
+2026-06-10 13:32:14,127 - INFO - ⏳ Waiting for page to fully load...
+2026-06-10 13:32:14,127 - INFO - ⏳ Waiting for play button to appear: .play-btn
+2026-06-10 13:32:14,127 - INFO -    (Play button indicates the page has fully loaded)
+2026-06-10 13:32:16,286 - INFO - ⏳ Play button not found yet... (attempt 1/12)
+2026-06-10 13:32:16,286 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:32:38,331 - INFO - ⏳ Play button found but not visible yet... (attempt 2/12)
+2026-06-10 13:32:38,331 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:33:00,360 - INFO - ⏳ Play button found but not visible yet... (attempt 3/12)
+2026-06-10 13:33:00,360 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:33:22,383 - INFO - ⏳ Play button found but not visible yet... (attempt 4/12)
+2026-06-10 13:33:22,383 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:33:44,416 - INFO - ⏳ Play button found but not visible yet... (attempt 5/12)
+2026-06-10 13:33:44,416 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:34:07,458 - INFO - ⏳ Play button found but not visible yet... (attempt 6/12)
+2026-06-10 13:34:07,458 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:34:30,519 - INFO - ⏳ Play button found but not visible yet... (attempt 7/12)
+2026-06-10 13:34:30,519 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:34:52,558 - INFO - ⏳ Play button found but not visible yet... (attempt 8/12)
+2026-06-10 13:34:52,558 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:36:18,129 - INFO - ⏳ Play button found but not visible yet... (attempt 9/12)
+2026-06-10 13:36:18,129 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:36:40,168 - INFO - ⏳ Play button found but not visible yet... (attempt 10/12)
+2026-06-10 13:36:40,168 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:37:02,196 - INFO - ⏳ Play button found but not visible yet... (attempt 11/12)
+2026-06-10 13:37:02,196 - INFO -    Waiting 20 seconds before next check...
+2026-06-10 13:37:24,230 - INFO - ⏳ Play button found but not visible yet... (attempt 12/12)
+2026-06-10 13:37:24,230 - WARNING - ⚠️ Play button not found after all attempts, trying alternative selectors...
+2026-06-10 13:37:24,233 - INFO - ✅ Found play button with alternative selector: a.play-btn
+2026-06-10 13:37:54,275 - INFO - ✅ Found play button with alternative selector: .pc-new-video-box .play-btn
+2026-06-10 13:38:24,294 - INFO - ✅ Found play button with alternative selector: a[class*="play"]
+2026-06-10 13:38:54,309 - INFO - 🔍 Waiting for canvas element: .pc-new-video-box
+2026-06-10 14:01:20,451 - INFO - ⏳ Waiting for canvas element... (attempt 1/10)
+2026-06-10 14:01:43,823 - INFO - ⏳ Waiting for canvas element... (attempt 2/10)
+2026-06-10 14:01:58,887 - INFO - ⏳ Waiting for canvas element... (attempt 3/10)
+2026-06-10 14:02:13,910 - INFO - ⏳ Waiting for canvas element... (attempt 4/10)
+2026-06-10 19:25:31,545 - INFO - ⏳ Waiting for canvas element... (attempt 5/10)
+2026-06-10 19:50:07,588 - INFO - ⏳ Waiting for canvas element... (attempt 6/10)
+2026-06-10 19:50:22,603 - ERROR - ❌ Fatal error in capture process for KHODAL: Locator.count: Target page, context or browser has been closed
+2026-06-10 19:50:22,612 - INFO - 🏁 Session completed for KHODAL

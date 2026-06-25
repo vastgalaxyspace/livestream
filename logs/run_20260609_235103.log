@@ -1,0 +1,27 @@
+2026-06-09 23:51:03,458 - INFO - Runtime log file: C:\Users\ratan\OneDrive\Desktop\CLEVGUARD 220\LiveStreamData\logs\run_20260609_235103.log
+2026-06-09 23:51:08,092 - INFO - ✅ Loaded configuration for 1 users
+2026-06-09 23:51:12,210 - INFO - 🎯 Starting sessions for 1 enabled users
+2026-06-09 23:51:12,210 - INFO - 🚀 Starting session for KHODAL (User 1) with profile: user_data\user_0
+2026-06-09 23:51:14,005 - INFO - Logging in user: KHODAL (MAINBAZAAR788@gmail.com)
+2026-06-09 23:51:17,189 - INFO - KHODAL already appears to be logged in: https://account.clevguard.org/home
+2026-06-09 23:51:21,205 - INFO - 📸 Using screenshot capture for KHODAL
+2026-06-09 23:51:21,205 - INFO - 📸 Starting capture process for KHODAL
+2026-06-09 23:51:21,205 - INFO - 🌐 Navigating to live view page (this may take time to load)...
+2026-06-09 23:51:21,506 - INFO - ⏳ Waiting for page to fully load...
+2026-06-09 23:51:21,506 - INFO - ⏳ Waiting for play button to appear: .play-btn
+2026-06-09 23:51:21,506 - INFO -    (Play button indicates the page has fully loaded)
+2026-06-09 23:51:23,729 - INFO - ⏳ Play button not found yet... (attempt 1/12)
+2026-06-09 23:51:23,738 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:51:45,795 - INFO - ⏳ Play button found but not visible yet... (attempt 2/12)
+2026-06-09 23:51:45,801 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:52:07,996 - INFO - ⏳ Play button found but not visible yet... (attempt 3/12)
+2026-06-09 23:52:07,996 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:52:30,042 - INFO - ⏳ Play button found but not visible yet... (attempt 4/12)
+2026-06-09 23:52:30,042 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:52:52,224 - INFO - ⏳ Play button found but not visible yet... (attempt 5/12)
+2026-06-09 23:52:52,227 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:53:14,280 - INFO - ⏳ Play button found but not visible yet... (attempt 6/12)
+2026-06-09 23:53:14,280 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 23:53:36,328 - ERROR - ❌ Fatal error in capture process for KHODAL: Locator.count: Target page, context or browser has been closed
+2026-06-09 23:53:36,332 - INFO - 🏁 Session completed for KHODAL
+2026-06-09 23:53:36,684 - INFO - 🏁 All user sessions completed

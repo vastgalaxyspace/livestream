@@ -1,0 +1,19 @@
+2026-06-09 16:10:26,892 - INFO - Runtime log file: C:\Users\ratan\OneDrive\Desktop\CLEVGUARD 220\LiveStreamData\logs\run_20260609_161026.log
+2026-06-09 16:10:34,682 - INFO - ✅ Loaded configuration for 1 users
+2026-06-09 16:10:38,629 - INFO - 🎯 Starting sessions for 1 enabled users
+2026-06-09 16:10:38,629 - INFO - 🚀 Starting session for KHODAL (User 1) with profile: user_data\user_0
+2026-06-09 16:10:41,290 - INFO - Logging in user: KHODAL (MAINBAZAAR788@gmail.com)
+2026-06-09 16:10:44,626 - INFO - KHODAL already appears to be logged in: https://account.clevguard.org/home
+2026-06-09 16:10:48,642 - INFO - 📸 Using screenshot capture for KHODAL
+2026-06-09 16:10:48,642 - INFO - 📸 Starting capture process for KHODAL
+2026-06-09 16:10:48,642 - INFO - 🌐 Navigating to live view page (this may take time to load)...
+2026-06-09 16:10:49,015 - INFO - ⏳ Waiting for page to fully load...
+2026-06-09 16:10:49,015 - INFO - ⏳ Waiting for play button to appear: .play-btn
+2026-06-09 16:10:49,016 - INFO -    (Play button indicates the page has fully loaded)
+2026-06-09 16:10:51,222 - INFO - ⏳ Play button not found yet... (attempt 1/12)
+2026-06-09 16:10:51,223 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 17:06:09,595 - INFO - ⏳ Play button found but not visible yet... (attempt 2/12)
+2026-06-09 17:06:09,596 - INFO -    Waiting 20 seconds before next check...
+2026-06-09 19:57:47,049 - ERROR - ❌ Fatal error in capture process for KHODAL: Locator.count: Target page, context or browser has been closed
+2026-06-09 19:57:47,049 - INFO - 🏁 Session completed for KHODAL
+2026-06-09 19:57:47,133 - INFO - 🏁 All user sessions completed
